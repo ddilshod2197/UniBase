@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="{{ url_for('master_add') }}" method="post">
+        <div>
+            Subject nomi: <input type="text" name="subject">
+        </div>
+        <input type="submit" placeholder="Submit">
+    </form>
+</body>
+</html>
